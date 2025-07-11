@@ -44,10 +44,6 @@ export default function LoginPage() {
                     <Label htmlFor="email">Email</Label>
                     <Input id="email" type="email" placeholder="m@example.com" required />
                   </div>
-                  <div className="grid gap-2">
-                    <Label htmlFor="password-email">Password</Label>
-                    <Input id="password-email" type="password" required />
-                  </div>
                   <Button type="submit" className="w-full">Sign In</Button>
                 </div>
               </form>
@@ -58,10 +54,6 @@ export default function LoginPage() {
                   <div className="grid gap-2">
                     <Label htmlFor="mobile">Mobile Number</Label>
                     <Input id="mobile" type="tel" placeholder="+1 (555) 000-0000" required />
-                  </div>
-                   <div className="grid gap-2">
-                    <Label htmlFor="password-mobile">Password</Label>
-                    <Input id="password-mobile" type="password" required />
                   </div>
                   <Button type="submit" className="w-full">Sign In</Button>
                 </div>
