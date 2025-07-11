@@ -22,7 +22,6 @@ const Logo = ({ className, size = "md" }: { className?: string; size?: "sm" | "m
         alt="Velvet Luxury Salon logo"
         width={width}
         height={height}
-        className="rounded-md" 
       />
     </div>
   );
