@@ -7,8 +7,8 @@ const sizeClasses = {
     height: 120,
   },
   md: {
-    width: 160,
-    height: 160,
+    width: 180,
+    height: 180,
   },
 };
 

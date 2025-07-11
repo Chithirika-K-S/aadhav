@@ -8,23 +8,23 @@ body {
 
 @layer base {
   :root {
-    --background: 273 27% 90%;
+    --background: 0 0% 100%;
     --foreground: 274 53% 15%;
-    --card: 273 27% 95%;
+    --card: 0 0% 100%;
     --card-foreground: 274 53% 15%;
-    --popover: 273 27% 95%;
+    --popover: 0 0% 100%;
     --popover-foreground: 274 53% 15%;
     --primary: 274 53% 41%;
     --primary-foreground: 0 0% 98%;
-    --secondary: 0 71% 90%;
+    --secondary: 273 27% 90%;
     --secondary-foreground: 274 53% 41%;
-    --muted: 273 27% 85%;
+    --muted: 273 27% 95%;
     --muted-foreground: 274 53% 30%;
-    --accent: 0 71% 86%;
+    --accent: 273 27% 90%;
     --accent-foreground: 274 53% 25%;
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 0 0% 98%;
-    --border: 273 27% 80%;
+    --border: 273 27% 85%;
     --input: 273 27% 85%;
     --ring: 274 53% 41%;
     --chart-1: 12 76% 61%;

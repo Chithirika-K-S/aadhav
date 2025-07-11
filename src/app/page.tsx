@@ -17,10 +17,10 @@ export default function Home() {
   };
 
   return (
-    <div className="min-h-screen flex flex-col items-center justify-center bg-white p-4">
+    <div className="min-h-screen flex flex-col items-center justify-center bg-background p-4">
       <div className="w-full max-w-sm mx-auto">
         <div className="mb-6">
-            <Logo size="md" />
+          <Logo size="md" />
         </div>
 
         <Tabs defaultValue="email" className="w-full">
@@ -29,31 +29,27 @@ export default function Home() {
             <TabsTrigger value="mobile">Mobile</TabsTrigger>
           </TabsList>
           <TabsContent value="email">
-              <form onSubmit={handleLogin} className="pt-4">
-                <div className="grid gap-4">
-                  <div className="grid gap-2">
-                    <Label htmlFor="email">Email</Label>
-                    <Input id="email" type="email" placeholder="m@example.com" required />
-                  </div>
-                  <Button type="submit" className="w-full">Sign In</Button>
-                </div>
-              </form>
+            <form onSubmit={handleLogin} className="pt-4 space-y-4">
+              <div className="grid gap-2">
+                <Label htmlFor="email">Email</Label>
+                <Input id="email" type="email" placeholder="m@example.com" required />
+              </div>
+              <Button type="submit" className="w-full">Sign In</Button>
+            </form>
           </TabsContent>
           <TabsContent value="mobile">
-              <form onSubmit={handleLogin} className="pt-4">
-                <div className="grid gap-4">
-                  <div className="grid gap-2">
-                    <Label htmlFor="mobile">Mobile Number</Label>
-                    <Input id="mobile" type="tel" placeholder="+1 (555) 000-0000" required />
-                  </div>
-                  <Button type="submit" className="w-full">Sign In</Button>
-                </div>
-              </form>
+            <form onSubmit={handleLogin} className="pt-4 space-y-4">
+              <div className="grid gap-2">
+                <Label htmlFor="mobile">Mobile Number</Label>
+                <Input id="mobile" type="tel" placeholder="+1 (555) 000-0000" required />
+              </div>
+              <Button type="submit" className="w-full">Sign In</Button>
+            </form>
           </TabsContent>
         </Tabs>
-        <div className="mt-4 text-center text-sm text-gray-500">
+        <div className="mt-4 text-center text-sm text-muted-foreground">
           Don&apos;t have an account?{' '}
-          <Link href="#" className="underline text-purple-700">
+          <Link href="#" className="underline text-primary">
             Sign up
           </Link>
         </div>
