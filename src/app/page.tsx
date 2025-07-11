@@ -1,42 +1,67 @@
-import Image from 'next/image';
+'use client';
+
 import Link from 'next/link';
+import { useRouter } from 'next/navigation';
 import { Button } from '@/components/ui/button';
-import { Card, CardContent } from '@/components/ui/card';
+import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
+import { Input } from '@/components/ui/input';
+import { Label } from '@/components/ui/label';
+import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 import Logo from '@/components/custom/logo';
-import { ArrowRight } from 'lucide-react';
 
 export default function Home() {
+  const router = useRouter();
+
+  const handleLogin = (e: React.FormEvent) => {
+    e.preventDefault();
+    router.push('/dashboard');
+  };
+
   return (
-    <div className="relative min-h-screen flex items-center justify-center p-4 overflow-hidden">
-      <Image
-        src="https://placehold.co/1920x1080.png"
-        alt="Salon background"
-        fill
-        className="object-cover z-0"
-        data-ai-hint="salon interior"
-      />
-      <div className="absolute inset-0 bg-gradient-to-br from-background/80 via-background/60 to-transparent z-10" />
-      
-      <Card className="z-20 w-full max-w-md bg-card/80 backdrop-blur-sm shadow-2xl">
-        <CardContent className="p-8 text-center flex flex-col items-center">
-          <div className="mb-8">
-            <Logo />
+    <div className="min-h-screen flex items-center justify-center bg-background p-4">
+      <Card className="w-full max-w-sm mx-auto shadow-2xl">
+        <CardHeader className="text-center">
+          <div className="mb-6 flex justify-center">
+             <Logo size="sm" />
           </div>
-
-          <h2 className="font-headline text-4xl font-bold text-primary-foreground mb-3">
-            Experience True Luxury
-          </h2>
-
-          <p className="text-muted-foreground mb-8 max-w-sm">
-            Book your appointment at Velvet Luxe and indulge in an unparalleled salon experience.
-          </p>
-          
-          <Button asChild size="lg" className="w-full font-bold text-lg">
-            <Link href="/login">
-              Login / Sign Up
-              <ArrowRight className="ml-2 h-5 w-5" />
+          <CardTitle className="font-headline text-2xl">Welcome</CardTitle>
+          <CardDescription>Sign in or create an account to continue.</CardDescription>
+        </CardHeader>
+        <CardContent>
+          <Tabs defaultValue="email" className="w-full">
+            <TabsList className="grid w-full grid-cols-2">
+              <TabsTrigger value="email">Email</TabsTrigger>
+              <TabsTrigger value="mobile">Mobile</TabsTrigger>
+            </TabsList>
+            <TabsContent value="email">
+              <form onSubmit={handleLogin}>
+                <div className="grid gap-4 py-4">
+                  <div className="grid gap-2">
+                    <Label htmlFor="email">Email</Label>
+                    <Input id="email" type="email" placeholder="m@example.com" required />
+                  </div>
+                  <Button type="submit" className="w-full">Sign In</Button>
+                </div>
+              </form>
+            </TabsContent>
+            <TabsContent value="mobile">
+              <form onSubmit={handleLogin}>
+                <div className="grid gap-4 py-4">
+                  <div className="grid gap-2">
+                    <Label htmlFor="mobile">Mobile Number</Label>
+                    <Input id="mobile" type="tel" placeholder="+1 (555) 000-0000" required />
+                  </div>
+                  <Button type="submit" className="w-full">Sign In</Button>
+                </div>
+              </form>
+            </TabsContent>
+          </Tabs>
+          <div className="mt-4 text-center text-sm">
+            Don't have an account?{' '}
+            <Link href="#" className="underline text-primary">
+              Sign up
             </Link>
-          </Button>
+          </div>
         </CardContent>
       </Card>
     </div>
