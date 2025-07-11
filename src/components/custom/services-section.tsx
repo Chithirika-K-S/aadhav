@@ -1,5 +1,5 @@
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { Scissors, Sparkles, PaintBrush, Hand, Footprints, Wind } from 'lucide-react';
+import { Scissors, Sparkles, Paintbrush, Hand, Footprints, Wind } from 'lucide-react';
 
 const services = [
   {
@@ -8,7 +8,7 @@ const services = [
     description: "Precision cuts and elegant styling for all occasions.",
   },
   {
-    icon: PaintBrush,
+    icon: Paintbrush,
     title: "Color & Highlights",
     description: "Vibrant, long-lasting color from our expert colorists.",
   },
