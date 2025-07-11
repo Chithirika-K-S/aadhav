@@ -3,33 +3,27 @@ import Image from "next/image";
 
 const sizeClasses = {
   sm: {
-    width: 40,
-    height: 40,
-    text: "text-2xl",
+    width: 120,
+    height: 120,
   },
   md: {
-    width: 56,
-    height: 56,
-    text: "text-3xl",
+    width: 160,
+    height: 160,
   },
 };
 
 const Logo = ({ className, size = "md" }: { className?: string; size?: "sm" | "md" }) => {
-  const { width, height, text } = sizeClasses[size];
+  const { width, height } = sizeClasses[size];
 
   return (
-    <div className={cn("flex items-center gap-3", className)}>
+    <div className={cn("flex items-center justify-center", className)}>
       <Image 
-        src={`https://placehold.co/${width}x${height}.png`} 
-        alt="Velvet Luxe logo"
+        src="/logo.png" 
+        alt="Velvet Luxury Salon logo"
         width={width}
         height={height}
-        data-ai-hint="logo diamond"
         className="rounded-md" 
       />
-      <h1 className={cn(text, "font-headline font-bold text-primary-foreground tracking-tight")}>
-        Velvet Luxe
-      </h1>
     </div>
   );
 };
