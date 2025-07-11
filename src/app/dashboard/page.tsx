@@ -2,6 +2,7 @@ import OffersSection from "@/components/custom/offers-section";
 import ServicesSection from "@/components/custom/services-section";
 import BookingSection from "@/components/custom/booking-section";
 import { Separator } from "@/components/ui/separator";
+import BeautyTipsSection from "@/components/custom/beauty-tips-section";
 
 export default function DashboardPage() {
   return (
@@ -23,6 +24,8 @@ export default function DashboardPage() {
             <OffersSection />
             <Separator />
             <ServicesSection />
+            <Separator />
+            <BeautyTipsSection />
           </div>
           <div className="lg:col-span-1">
             <BookingSection />
