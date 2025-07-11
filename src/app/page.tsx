@@ -5,7 +5,6 @@ import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
-import Logo from '@/components/custom/logo';
 import Link from 'next/link';
 
 export default function Home() {
@@ -19,8 +18,9 @@ export default function Home() {
   return (
     <div className="min-h-screen flex flex-col items-center justify-center bg-background p-4">
       <div className="w-full max-w-sm mx-auto">
-        <div className="mb-6">
-          <Logo size="md" />
+        <div className="mb-6 text-center">
+          <h1 className="text-3xl font-headline font-bold text-primary">Velvet Luxe Appointments</h1>
+          <p className="text-muted-foreground">Sign in to continue</p>
         </div>
 
         <Tabs defaultValue="email" className="w-full">

@@ -1,5 +1,4 @@
 import { Clock, Instagram, Mail, MapPin, Phone } from 'lucide-react';
-import Logo from './logo';
 import Link from 'next/link';
 
 const Footer = () => {
@@ -8,7 +7,7 @@ const Footer = () => {
       <div className="container mx-auto py-12 px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
           <div className="space-y-4">
-            <Logo />
+            <h2 className="font-headline text-2xl font-bold">Velvet Luxe</h2>
             <p className="text-sm text-primary-foreground/80">
               Indulge in luxury and style. Your personal oasis for beauty and relaxation.
             </p>
